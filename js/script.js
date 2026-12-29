@@ -86,7 +86,7 @@ const S=[
 ['Food Delivery Website','A food ordering site, from a bold hero and cuisine categories to popular dishes and offers.','',['Web UI','Ordering flow','Visual design'],spage('food','Food delivery')],
 ['Travel Booking Website','A tour booking site with destinations, packages and a clear 3-step booking journey.','',['Web UI','Booking flow','Visual design'],spage('trav','Travel booking')]]},
 {n:'Web Development',d:'Websites and web apps, built end to end from first sketch to launch.',c:[
-['AI Resume Analyzer','A web app that reviews a resume with AI and shows what to improve.','Live project',['Python','Flask','MySQL','Google Gemini'],reel('assets/clips/resume-analyzer.mp4','assets/clips/resume-analyzer.jpg','Resume Analyzer',24),'https://resumeanalyzer-rr8k.onrender.com/'],
+['AI Resume Analyzer','A web app that reviews a resume with AI and shows what to improve.','Live project',['Python','Flask','MySQL','Google Gemini'],reel('assets/clips/resume-analyzer.mp4','assets/clips/resume-analyzer.jpg','Resume Analyzer',24),'https://resume-analyzerpro.vercel.app/'],
 ['Spider Portfolio','A dark, animated personal portfolio: a bold spider-themed hero, a photo that reveals on hover, project cards and a contact form.','Live project',['Animation','Dark UI','Portfolio'],reel('assets/clips/spider-portfolio.mp4','assets/clips/spider-portfolio.jpg','Spider Portfolio',20),'https://spiderportfolio-sk.vercel.app/']]}];
 const doors=[...document.querySelectorAll('.door')],room=$('#room'),en=$('#gate');
 const lock=v=>document.body.style.overflow=v?'hidden':'';
